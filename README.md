@@ -1,12 +1,89 @@
-# React + Vite
+🎮 Pattern Grid - React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A gaming-inspired, responsive neon grid built with React + Vite.
+Create colorful animated patterns with interactive controls for rows and columns.
 
-Currently, two official plugins are available:
+🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Check out the live demo: https://game-selection-page-mwla.vercel.app/
 
-## Expanding the ESLint configuration
+✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Responsive, centered grid layout
+
+Neon-style cells: green, blue, red
+
+Animated red zigzag pattern
+
+Interactive controls for rows and columns
+
+Modern gaming-inspired UI with hover effects
+
+Works seamlessly on desktop and mobile
+
+📂 Project Structure
+pattern-grid/
+├─ src/
+│  ├─ App.jsx          # Main React component
+│  ├─ index.css        # Neon, responsive, gaming styles
+│  └─ pattern.js       # Grid pattern generation
+├─ public/             # Static assets (images if any)
+├─ index.html
+├─ package.json
+└─ vite.config.js
+
+💻 Tech Stack
+
+React - Frontend UI library
+
+Vite - Lightning-fast build tool with HMR
+
+CSS - Custom neon and responsive styling
+
+Google Fonts: Orbitron - Futuristic gaming font
+
+⚡ Getting Started
+1. Clone the repository
+git clone https://github.com/yourusername/pattern-grid.git
+cd pattern-grid
+
+2. Install dependencies
+npm install
+
+3. Run the development server
+npm run dev
+
+
+Open http://localhost:5173
+
+
+4. Build for production
+npm run build
+
+
+Preview production build:
+
+npm run preview
+
+🎨 Customization
+
+Modify colors in index.css:
+
+.cell.green { ... }
+.cell.blue  { ... }
+.cell.red   { ... }
+
+
+Adjust grid animation speed in App.jsx (currently 300ms per tick)
+
+Change default rows and columns via useState in App.jsx
+
+
+
+
+
+
+
+
+
+Follow instructions to deploy
